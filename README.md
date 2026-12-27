@@ -1,3 +1,5 @@
+**🇬🇧 English** | [🇻🇳 Tiếng Việt](README.vi.md)
+
 # cutroom - a free video editing skill for AI agents
 
 Hand your agent a raw video (or just a voice recording) and get back a posted-ready one: dead air and "um"s cut, retakes found and removed, punch-in zooms on jump cuts, focus zooms on what you're talking about, word-by-word captions, animated motion-graphics cards (title, lower third, keyword, counting stats, numbered steps, chapter, subscribe), pictures and B-roll where you ask for them, loudness at -14 LUFS, optional ducked music, and 9:16 for Reels/Shorts/TikTok.
